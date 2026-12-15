@@ -1,0 +1,64 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "https://unsplash.com",
+          "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "https://unsplash.com",
+          "description": "A cultural hub famous for its art, diverse cuisine, and vibrant laneways."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "https://unsplash.com",
+          "description": "A bustling metropolis blending ultramodern skyscrapers with historic temples."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "https://unsplash.com",
+          "description": "Known for its classical Buddhist temples, gardens, imperial palaces, and traditional wooden houses."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "https://unsplash.com",
+      "description": "A UNESCO World Heritage site and the largest religious monument in the world."
+    },
+    {
+      "id": 2,
+      "name": "Taj Mahal, India",
+      "imageUrl": "https://unsplash.com",
+      "description": "An iconic white marble mausoleum renowned for its Mughal architecture and timeless beauty."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "https://unsplash.com",
+      "description": "An island known for its scuba diving, turquoise lagoon, and luxury overwater bungalows."
+    },
+    {
+      "id": 2,
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "https://unsplash.com",
+      "description": "A famous beach in Rio de Janeiro known for its vibrant atmosphere and scenic coastline."
+    }
+  ]
+}
