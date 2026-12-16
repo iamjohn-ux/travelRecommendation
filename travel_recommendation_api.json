@@ -6,12 +6,12 @@
       "cities": [
         {
           "name": "Sydney, Australia",
-          "imageUrl": "https://unsplash.com",
+          "imageUrl": "https://wikimedia.org",
           "description": "A vibrant city known for its iconic landmarks like the Sydney Opera House and Sydney Harbour Bridge."
         },
         {
           "name": "Melbourne, Australia",
-          "imageUrl": "https://unsplash.com",
+          "imageUrl": "https://wikimedia.org",
           "description": "A cultural hub famous for its art, diverse cuisine, and vibrant laneways."
         }
       ]
@@ -22,12 +22,12 @@
       "cities": [
         {
           "name": "Tokyo, Japan",
-          "imageUrl": "https://unsplash.com",
+          "imageUrl": "https://wikimedia.org",
           "description": "A bustling metropolis blending ultramodern skyscrapers with historic temples."
         },
         {
           "name": "Kyoto, Japan",
-          "imageUrl": "https://unsplash.com",
+          "imageUrl": "https://wikimedia.org",
           "description": "Known for its classical Buddhist temples, gardens, imperial palaces, and traditional wooden houses."
         }
       ]
@@ -37,13 +37,13 @@
     {
       "id": 1,
       "name": "Angkor Wat, Cambodia",
-      "imageUrl": "https://unsplash.com",
+      "imageUrl": "https://wikimedia.org",
       "description": "A UNESCO World Heritage site and the largest religious monument in the world."
     },
     {
       "id": 2,
       "name": "Taj Mahal, India",
-      "imageUrl": "https://unsplash.com",
+      "imageUrl": "https://wikimedia.org",
       "description": "An iconic white marble mausoleum renowned for its Mughal architecture and timeless beauty."
     }
   ],
@@ -51,14 +51,15 @@
     {
       "id": 1,
       "name": "Bora Bora, French Polynesia",
-      "imageUrl": "https://unsplash.com",
+      "imageUrl": "https://wikimedia.org",
       "description": "An island known for its scuba diving, turquoise lagoon, and luxury overwater bungalows."
     },
     {
       "id": 2,
       "name": "Copacabana Beach, Brazil",
-      "imageUrl": "https://unsplash.com",
+      "imageUrl": "https://wikimedia.org",
       "description": "A famous beach in Rio de Janeiro known for its vibrant atmosphere and scenic coastline."
     }
   ]
 }
+
