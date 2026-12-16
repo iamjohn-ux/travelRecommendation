@@ -37,7 +37,7 @@ function makeSceneImage(title, c1, c2, type) {
     `;
   }
 
-  const svg = `<svg xmlns="http://w3.org" width="800" height="360" viewBox="0 0 800 360">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stop-color="${c1}"/>
